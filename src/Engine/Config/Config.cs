@@ -383,6 +383,19 @@ namespace Smuxi.Engine
                 }
             );
             
+            prefix = "Engine/Users/DEFAULT/Servers/IRC/irc.wondernet.nu/";
+            Get(prefix + "Hostname", "irc.wondernet.nu");
+            Get(prefix + "Port", 7000);
+            Get(prefix + "Network", "WonderNet");
+            Get(prefix + "Nickname", String.Empty);
+            Get(prefix + "Realname", String.Empty);
+            Get(prefix + "Username", String.Empty);
+            Get(prefix + "Password", String.Empty);
+            Get(prefix + "UseEncryption", true);
+            Get(prefix + "ValidateServerCertificate", true);
+            Get(prefix + "OnStartupConnect", false);
+            Get(prefix + "OnConnectCommands", new string[] {}); 
+            
             prefix = "Engine/Users/DEFAULT/Servers/IRC/irc.gimp.org/";
             Get(prefix + "Hostname", "irc.gimp.org");
             Get(prefix + "Port", 6667);
